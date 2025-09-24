@@ -1,0 +1,18 @@
+CREATE DATABASE IF NOT EXISTS mini_dictionary;
+USE mini_dictionary;
+
+CREATE TABLE dictionary (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    word VARCHAR(100) NOT NULL UNIQUE,
+    meaning TEXT NOT NULL,
+    synonyms TEXT,
+    antonyms TEXT,
+    related_words TEXT
+);
+
+INSERT INTO dictionary (word, meaning, synonyms, antonyms, related_words) VALUES
+('happy', 'Feeling or showing pleasure or contentment.', 'joyful, glad, pleased', 'sad, unhappy, miserable', 'smile, joy, laugh'),
+('computer', 'An electronic device for storing and processing data.', 'PC, laptop, machine', 'manual, analog', 'software, hardware, internet'),
+('book', 'A written or printed work consisting of pages glued or sewn together.', 'novel, text, volume', 'digital, e-book', 'read, library, author'),
+('fast', 'Moving or capable of moving at high speed.', 'quick, rapid, swift', 'slow, leisurely', 'speed, run, hurry'),
+('love', 'An intense feeling of deep affection.', 'affection, fondness, adoration', 'hate, dislike', 'heart, romance, care');
